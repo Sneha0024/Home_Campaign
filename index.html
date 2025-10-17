@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+    <body class="bg-gray-100">
+
+  <!-- Header Section -->
+  <header class="relative w-full h-screen overflow-hidden">
+    <!-- Background Image -->
+    <img
+      src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80"
+      alt="Luxury Home"
+      class="w-full h-full object-cover brightness-75">
+
+    <!-- Overlay Navbar -->
+<nav class="absolute top-0 left-0 w-full z-20 flex items-center justify-between px-8 py-5 bg-white/0">
+
+  <!-- Left Nav Links -->
+  <ul class="hidden md:flex items-center gap-6 text-white font-normal text-sm tracking-wide">
+    <li><a href="#" class="hover:text-lime-300 transition">About Us</a></li>
+    <li><a href="#" class="hover:text-lime-300 transition">Listing</a></li>
+    <li><a href="#" class="hover:text-lime-300 transition">Features</a></li>
+    <li><a href="#" class="hover:text-lime-300 transition">Blogs</a></li>
+  </ul>
+
+  <!-- Center Logo (absolutely centered) -->
+  <div class="absolute left-1/2 transform -translate-x-1/2">
+    <h1 class="text-2xl font-bold text-white tracking-wider uppercase">Real-XT</h1>
+  </div>
+
+  <!-- Right Button -->
+  <div>
+    <button
+      class="flex flex-row gap-1 bg-lime-400 text-gray-900 px-3 py-2 rounded-lg font-semibold text-xs hover:bg-lime-500 transition">
+      Add Listing
+      <span>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor"
+          class="w-4 h-4">
+          <path fill-rule="evenodd"
+            d="M8 15A7 7 0 1 0 8 1a7 7 0 0 0 0 14Zm.75-10.25v2.5h2.5a.75.75 0 0 1 0 1.5h-2.5v2.5a.75.75 0 0 1-1.5 0v-2.5h-2.5a.75.75 0 0 1 0-1.5h2.5v-2.5a.75.75 0 0 1 1.5 0Z"
+            clip-rule="evenodd" />
+        </svg>
+      </span>
+    </button>
+  </div>
+
+  <!-- Mobile Menu Button -->
+  <button class="md:hidden text-white">
+    <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7" fill="none" viewBox="0 0 24 24"
+      stroke="currentColor" stroke-width="2">
+      <path stroke-linecap="round" stroke-linejoin="round"
+        d="M4 6h16M4 12h16M4 18h16" />
+    </svg>
+  </button>
+</nav>
+
+
+    <!-- Hero Content -->
+    <div class="absolute inset-0 flex flex-col justify-center items-center text-center text-white px-6">
+      <h2 class="text-4xl md:text-6xl font-bold mb-4 drop-shadow-lg">Find Your Perfect Home</h2>
+      <p class="text-lg md:text-xl opacity-90 mb-8">Discover properties tailored to your lifestyle</p>
+      <button class="bg-lime-400 text-gray-900 px-6 py-3 rounded-lg font-semibold hover:bg-lime-500 transition">
+        Explore Listings
+      </button>
+    </div>
+  </header>
+  
+ 
+
+ 
+
+
+</body>
+</html>
